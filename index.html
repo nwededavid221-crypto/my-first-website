@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BU-COS 107 Group Assignment</title>
+</head>
+<body id="top">
+
+  <!-- SEMANTIC TAGS: header + nav -->
+  <header>
+    <h1>BUCOS 107 Final Group Assignment</h1>
+
+    <p>
+      Welcome to our BU-COSC 107 final group assignment. We are Group 3 of the CyberSecurity Group B class. This web page was created by our group based on all what we have done in class.
+    </p>
+
+    <p>
+      The topics covered on this page are audio and video elements, internal linking, tables, forms with commonly used form elements and dropdown lists, HTML semantic tags, and HTML entities.
+    </p>
+
+    <p>
+      The navigation menu below allows users to navigate through each sections with ease and each section also has a link to take you back to the top.
+    </p>
+
+    <p>
+      The names, matric numbers and departments of all the members of our group are listed in the members table.
+    </p>
+
+    
+    <nav>
+      <a href="#members">Members Table</a> |
+      <a href="#media">Audio &amp; Video</a> |
+      <a href="#forms">Forms</a> |
+      <a href="#semantic">Semantic Tags</a> |
+      <a href="#entities">Entities</a>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main>
+
+    
+    <section id="members">
+      <h2>1. Tables: Group Members</h2>
+      <p>A table organises data in rows and columns.</p>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>Group 3 Members</caption>
+        <thead>
+          <tr>
+            <th>S/N</th>
+            <th>Name</th>
+            <th>Matric Number</th>
+            <th>Department</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Nwauwa Emmanuella Chikamso</td>
+            <td>26/2180</td>
+            <td>Cybersecurity</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Nwede David Udoka</td>
+            <td>26/1180</td>
+            <td>Cybersecurity</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Komolafe Michael Abiola</td>
+            <td>26/0121</td>
+            <td>Cybersecurity</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Onipede Ednah Ibifuro</td>
+            <td>26/2672</td>
+            <td>Cybersecurity</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Osemudiamen Desmond</td>
+            <td>26/0878</td>
+            <td>Cybersecurity</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Oresotu Jemima Olubukola</td>
+            <td>26/2358</td>
+            <td>Cybersecurity</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Shonowo Emmanuel Oluwademilade</td>
+            <td>26/2313</td>
+            <td>Cybersecurity</td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>Okoli Duke Chiemerie</td>
+            <td>26/3009</td>
+            <td>Cybersecurity</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>Udochukwu Precious Chimeremma</td>
+            <td>26/0728</td>
+            <td>Cybersecurity</td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>Oduntan Oluwatunmise Demilade</td>
+            <td>26/1410</td>
+            <td>Cybersecurity</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><a href="#top">Back to top</a></p>
+    </section>
+
+    <hr>
+
+    <!-- AUDIO & VIDEO -->
+    <section id="media">
+      <h2>2. Audio &amp; Video Elements</h2>
+
+      <article>
+        <h3>Audio</h3>
+        <p>
+          The audio element lets us play sound files directly on a web page without any extra software. 
+        </p>
+        <figure>
+          <audio controls>
+            <source src="ocean.mp3" type="audio/mp3">
+            Your browser does not support the audio element.
+          </audio>
+          <figcaption>Figure 1: The calm sound of ocean waves.</figcaption>
+        </figure>
+      </article>
+
+      <article>
+        <h3>Video</h3>
+        <p>
+          The video element is used to play video files on a web page. 
+        </p>
+        <figure>
+          <video width="320" height="240" controls>
+            <source src="waves.mp4" type="video/mp4">
+            Your browser does not support the video element.
+          </video>
+          <figcaption>Figure 2: Waves rolling onto the shore.</figcaption>
+        </figure>
+      </article>
+
+      <p><a href="#top">Back to top</a></p>
+    </section>
+
+    <hr>
+
+    <!-- FORMS -->
+    <section id="forms">
+      <h2>3. Forms</h2>
+      <p>A form collects information from users using different input elements.</p>
+
+      <form action="#" method="post">
+
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <br><br>
+
+        <label for="matric">Matric Number:</label>
+        <input type="text" id="matric" name="matric">
+        <br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="15" max="60">
+        <br><br>
+
+        <!-- Radio buttons -->
+        <p>Gender:</p>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <br><br>
+
+        <!-- Checkboxes -->
+        <p>Hobbies:</p>
+        <input type="checkbox" id="reading" name="hobby" value="reading">
+        <label for="reading">Reading</label>
+        <input type="checkbox" id="coding" name="hobby" value="coding">
+        <label for="coding">Coding</label>
+        <input type="checkbox" id="music" name="hobby" value="music">
+        <label for="music">Music</label>
+        <br><br>
+
+        <!-- Dropdown list -->
+        <label for="department">Department:</label>
+        <select id="department" name="department">
+          <option value="">-- Select Department --</option>
+          <option value="cyb">Cybersecurity</option>
+          <option value="cs">Computer Science</option>
+          <option value="se">Software Engineering</option>
+          <option value="it">Information Technology</option>
+        </select>
+        <br><br>
+
+        <label for="level">Level:</label>
+        <select id="level" name="level">
+          <option value="100">100 Level</option>
+          <option value="200">200 Level</option>
+          <option value="300">300 Level</option>
+        </select>
+        <br><br>
+
+        <!-- Textarea -->
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="40" placeholder="Type your message here"></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear">
+      </form>
+
+      <p><a href="#top">Back to top</a></p>
+    </section>
+
+    <hr>
+
+    <!-- SEMANTIC TAGS -->
+    <section id="semantic">
+      <h2>4. HTML Semantic Tags</h2>
+      <p>Semantic tags describe the meaning of the content they hold. This page itself uses them:</p>
+
+      <ul>
+        <li>&lt;header&gt;: the introduction or top area of the page.</li>
+        <li>&lt;nav&gt;: a group of navigation links.</li>
+        <li>&lt;main&gt;: the main content of the page (used once).</li>
+        <li>&lt;section&gt;: a themed group of content.</li>
+        <li>&lt;article&gt;: a self-contained piece of content.</li>
+        <li>&lt;aside&gt;: side content related to the main content.</li>
+        <li>&lt;figure&gt; and &lt;figcaption&gt;: media with its caption.</li>
+        <li>&lt;footer&gt;: the bottom area of the page.</li>
+      </ul>
+
+      <aside>
+        <p><strong>Note:</strong> Semantic tags help screen readers and search engines understand a page.</p>
+      </aside>
+
+      <figure>
+        <img src="beach.jpg" alt="Sunset at the beach" width="300">
+        <figcaption>Figure 3: A calm sunset at the beach.</figcaption>
+      </figure>
+
+      <p><a href="#top">Back to top</a></p>
+    </section>
+
+    <hr>
+
+    <!-- HTML ENTITIES -->
+    <section id="entities">
+      <h2>5. HTML Entities</h2>
+      <p>Entities display reserved or special characters. They start with &amp; and end with ;</p>
+
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Entity</th>
+            <th>Result</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>&amp;lt;</td><td>&lt;</td><td>Less than</td></tr>
+          <tr><td>&amp;gt;</td><td>&gt;</td><td>Greater than</td></tr>
+          <tr><td>&amp;amp;</td><td>&amp;</td><td>Ampersand</td></tr>
+          <tr><td>&amp;quot;</td><td>&quot;</td><td>Double quote</td></tr>
+          <tr><td>&amp;nbsp;</td><td>&nbsp;</td><td>Non-breaking space</td></tr>
+          <tr><td>&amp;copy;</td><td>&copy;</td><td>Copyright</td></tr>
+          <tr><td>&amp;reg;</td><td>&reg;</td><td>Registered trademark</td></tr>
+          <tr><td>&amp;trade;</td><td>&trade;</td><td>Trademark</td></tr>
+          <tr><td>&amp;pound;</td><td>&pound;</td><td>Pound</td></tr>
+          <tr><td>&amp;euro;</td><td>&euro;</td><td>Euro</td></tr>
+          <tr><td>&amp;#8358;</td><td>&#8358;</td><td>Naira</td></tr>
+        </tbody>
+      </table>
+
+      <p>Example: 5 &gt; 3 and 2 &lt; 4, Fish &amp; Chips, Price: &#8358;5,000</p>
+
+      <p><a href="#top">Back to top</a></p>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 BU-COS 107 Group Assignment. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
